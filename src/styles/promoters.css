@@ -1,0 +1,58 @@
+.prPage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.prGrid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.prListCard {
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.prEmpty {
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #cbd5e1;
+}
+
+.prError {
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.prTableWrap {
+  overflow-x: auto;
+}
+
+.prTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.prTable th,
+.prTable td {
+  text-align: left;
+  padding: 14px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.prTable th {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+@media (max-width: 1100px) {
+  .prGrid {
+    grid-template-columns: 1fr;
+  }
+}

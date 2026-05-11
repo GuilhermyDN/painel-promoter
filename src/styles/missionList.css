@@ -1,0 +1,145 @@
+.missionPage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.missionPageTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 16px;
+}
+
+.missionPageTop h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+}
+
+.missionPageTop p {
+  margin: 0;
+  color: #9ca3af;
+}
+
+.missionStatCard {
+  min-width: 140px;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.missionStatCard span {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.missionStatCard strong {
+  font-size: 28px;
+}
+
+.missionEmptyBox {
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.missionEmptyBox.error {
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+.missionEmptyBox strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.missionEmptyBox p {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.missionTableWrap {
+  overflow-x: auto;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.missionTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 960px;
+}
+
+.missionTable thead th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #9ca3af;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.missionTable tbody td {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  vertical-align: top;
+}
+
+.missionTitleCell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.missionTitleCell strong {
+  font-size: 15px;
+}
+
+.missionTitleCell span {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.missionStatus {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.status-active {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.14);
+}
+
+.status-finished {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.14);
+}
+
+.status-cancelled {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.14);
+}
+
+.status-draft {
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.missionActionLink {
+  color: #86efac;
+  font-weight: 700;
+}
+
+.missionActionLink:hover {
+  text-decoration: underline;
+}

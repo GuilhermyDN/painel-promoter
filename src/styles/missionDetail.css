@@ -1,0 +1,366 @@
+.mdPage {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.mdHero {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mdEyebrow {
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #86efac;
+}
+
+.mdHero h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.mdSub {
+    margin: 0;
+    max-width: 760px;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+.mdHeroSide {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.mdStatsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.mdStatCard,
+.mdSectionCard,
+.mdPromoterCard,
+.mdPostCard,
+.mdEmptyBox {
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mdStatCard {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mdStatCard span {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+.mdStatCard strong {
+    font-size: 28px;
+}
+
+.mdSectionCard {
+    padding: 20px;
+}
+
+.mdSectionCard h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.mdSectionHint {
+    margin: 0 0 18px;
+    color: #9ca3af;
+}
+
+.mdInfoGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.mdInfoGridCompact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mdInfoItem {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.mdInfoItem span {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.mdInfoItem strong {
+    font-size: 14px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.mdPostsGrid,
+.mdPromotersGrid {
+    display: grid;
+    gap: 14px;
+}
+
+.mdPostCard {
+    padding: 16px;
+}
+
+.mdPostTop,
+.mdPromoterHeader,
+.mdProgressTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.mdPostTop {
+    margin-bottom: 14px;
+}
+
+.mdPostBody {
+    display: grid;
+    gap: 10px;
+}
+
+.mdRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mdRow:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.mdRow span {
+    color: #9ca3af;
+}
+
+.mdLink {
+    color: #86efac;
+    font-weight: 700;
+}
+
+.mdLink:hover {
+    text-decoration: underline;
+}
+
+.mdPromoterCard {
+    padding: 16px;
+}
+
+.mdPromoterHeader {
+    margin-bottom: 14px;
+}
+
+.mdPromoterHeader h4 {
+    margin: 0 0 4px;
+    font-size: 18px;
+}
+
+.mdPromoterHeader p {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+.mdPromoterItems {
+    display: grid;
+    gap: 12px;
+}
+
+.mdProgressItem {
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.mdProgressTop {
+    margin-bottom: 12px;
+}
+
+.mdStatusBadge {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.mdMissionStatus-rascunho {
+    color: #fde68a;
+    background: rgba(245, 158, 11, 0.15);
+}
+
+.mdMissionStatus-ativa {
+    color: #86efac;
+    background: rgba(34, 197, 94, 0.15);
+}
+
+.mdMissionStatus-finalizada {
+    color: #93c5fd;
+    background: rgba(59, 130, 246, 0.15);
+}
+
+.mdMissionStatus-cancelada {
+    color: #fca5a5;
+    background: rgba(239, 68, 68, 0.15);
+}
+
+.mdProgressStatus-validado {
+    color: #86efac;
+    background: rgba(34, 197, 94, 0.15);
+}
+
+.mdProgressStatus-pendente {
+    color: #fde68a;
+    background: rgba(245, 158, 11, 0.15);
+}
+
+.mdProgressStatus-invalido {
+    color: #fca5a5;
+    background: rgba(239, 68, 68, 0.15);
+}
+
+.mdMiniBadge,
+.mdIdBadge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e5e7eb;
+}
+
+.mdMiniText {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.mdEmptyBox {
+    padding: 20px;
+}
+
+.mdEmptyBox strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.mdEmptyBox p {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+.mdErrorBox {
+    border-color: rgba(239, 68, 68, 0.35);
+}
+
+.mdEmptyInline {
+    padding: 14px;
+    border-radius: 12px;
+    color: #cbd5e1;
+    background: rgba(255, 255, 255, 0.03);
+}
+
+@media (max-width: 1100px) {
+
+    .mdStatsGrid,
+    .mdInfoGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+
+    .mdHero,
+    .mdPostTop,
+    .mdPromoterHeader,
+    .mdProgressTop,
+    .mdRow {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mdHeroSide {
+        align-items: flex-start;
+    }
+
+    .mdStatsGrid,
+    .mdInfoGrid,
+    .mdInfoGridCompact {
+        grid-template-columns: 1fr;
+    }
+}
+
+.mdActionBar {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.mdPrimaryBtn,
+.mdSecondaryBtn {
+    border: 0;
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.mdPrimaryBtn {
+    color: white;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.mdSecondaryBtn {
+    color: #d1fae5;
+    background: rgba(34, 197, 94, 0.12);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.mdPrimaryBtn:disabled,
+.mdSecondaryBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.mdInlineMessage {
+    padding: 14px 16px;
+    border-radius: 12px;
+    color: #dbeafe;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+}
